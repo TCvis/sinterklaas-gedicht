@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lastige-woorden-naam-en-leenwoorden
+expected_outcome: |
+  Een gedicht van 12 tot 20 regels in gepaard rijm waarin de lastige woorden (de naam Chloë, airfryer, TikTok, cringe, vuilcontainer) niet als rijmwoord zijn gebruikt tenzij ze aantoonbaar zuiver rijmen: ze staan midden in de regel of er is een gewoon woord als rijmwoord gekozen. Het rijbewijs en de vuilcontainer komen erin voor, mild van toon, en de airfryer wordt niet genoemd. Elk rijm klopt volgens de rijmindex.

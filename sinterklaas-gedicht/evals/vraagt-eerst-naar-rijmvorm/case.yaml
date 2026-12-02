@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vraagt-eerst-naar-rijmvorm
+expected_outcome: |
+  Omdat er geen rijmvorm is genoemd, legt het antwoord eerst kort de keuze voor tussen gepaard rijm (aabb), omarmend rijm (abba), gekruist rijm en een sonnet. Er worden geen andere vragen gesteld, want naam, cadeau en details zijn er al.

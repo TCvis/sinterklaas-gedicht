@@ -1,0 +1,164 @@
+# Veelgebruikte rijmen
+
+Naslag voor als `scripts/rijmcheck.py` niet kan draaien. Elke regel is één rijmuitgang met gangbare woorden die erop rijmen: woorden op dezelfde regel rijmen op elkaar. Dit is een uittreksel van `data/rijmindex.tsv` (Wiktionary, dump van 2026-10-01, CC BY-SA 4.0; zie `data/BRONNEN.md`).
+
+- aaien, naaien, paaien, waaien, zaaien, draaien, graaien, snaaien, zwaaien, afwaaien, aanwaaien, uitzaaien, verwaaien, doordraaien
+- aak, baak, haak, kaak, laak, raak, vaak, zaak, braak, draak, kraak, smaak, spaak, wraak, makaak, schaak
+- aal, gaal, kaal, maal, paal, taal, zaal, egaal, kraal, ovaal, staal, bokaal, fataal, finaal, gemaal, ideaal
+- aan, baan, gaan, haan, kaan, maan, vaan, cyaan, graan, kraan, slaan, spaan, staan, traan, banaan, begaan
+- aar, baar, daar, gaar, haar, maar, naar, paar, vaar, waar, klaar, snaar, staar, zwaar, elkaar, gebaar
+- aard, baard, gaard, haard, kaart, paard, taart, vaart, waard, staart, zwaard, bedaard, apenstaart, bovenwaarts, hazenstaart, paradepaard
+- ach, dag, plag, slag, gezag, beslag, nekslag, ontslag, namiddag, overslag, zonnedag, goedendag, hagelslag, hamerslag, ophaaldag, arbeidsdag
+- acht, jacht, macht, nacht, wacht, zacht, dracht, gracht, kracht, schacht, geslacht, ongeacht, vannacht, verdacht, overmacht, nageslacht
+- ad, bad, dat, gat, kat, lat, mat, nat, pad, pat, rad, rat, vat, wat, zat, blad
+- affect, aspect, defect, direct, effect, object, dialect, subject, verrekt, ongedekt, imperfect, onbevlekt
+- al, bal, dal, gal, hal, mal, pal, val, wal, knal, kwal, stal, getal, overal, verval, vooral
+- aron, boon, loon, toon, zo'n, icoon, kloon, kroon, troon, vroon, gewoon, schoon, cycloon, patroon, persoon, zirkoon
+- as, als, bas, das, gas, jas, kas, pas, ras, sas, tas, was, glas, klas, kras, plas
+- attentie, defensie, dimensie, essentie, extensie, potentie, recensie, retentie, conventie, sequentie, suspensie, referentie, competentie, congruentie, excellentie, consistentie
+- baat, laat, maat, naad, raad, zaad, agaat, draad, graad, graat, kwaad, plaat, staat, karaat, oblaat, opmaat
+- bak, hak, jak, kak, lak, mak, pak, rak, tak, vak, zak, brak, frak, klak, knak, krak
+- bakken, hakken, kakken, pakken, zakken, knakken, plakken, smakken, snakken, afzakken, aanpakken, afvlakken, afzwakken, oudbakken, uitpakken, verbakken
+- balen, dalen, falen, halen, malen, palen, talen, dwalen, stalen, bepalen, inhalen, ophalen, stralen, verhalen, bestralen, doorhalen
+- ballen, vallen, wallen, knallen, stallen, bevallen, gevallen, bijvallen, ontvallen, vervallen, overvallen, verknallen, lastigvallen
+- bam, ham, kam, lam, mam, ram, tam, wam, gram, kram, pram, stam, vlam, madam, tamtam, boterham
+- ban, dan, kan, kán, man, pan, van, wan, plan, span, gespan, zageman, vroedman, waterman, achterman, buitenman
+- band, kant, land, pand, rand, tand, wand, want, brand, plant, riant, stand, bezant, mutant, octant, pedant
+- bang, gang, hang, lang, tang, vang, zang, drang, slang, spang, belang, gezang, pisang, sprang, dagenlang, jarenlang
+- baren, garen, haren, paren, varen, waren, blaren, klaren, sparen, bedaren, bevaren, bewaren, ervaren, aanvaren, besparen, opklaren
+- bassen, jassen, passen, wassen, krassen, plassen, bewassen, verassen, aanpassen, aanwassen, uitwassen, vergassen, verwassen, witwassen, onvolwassen
+- bast, gast, kast, last, mast, vast, kwast, damast, gepast, onvast, ballast, ongepast, zomergast, poppenkast, enthousiast
+- bat, bed, bet, het, ket, met, net, pet, set, tet, vet, wed, wet, zet, flat, fret
+- beat, biet, niet, piet, griet, sheet, sliet, debiet, gebied, spriet, acoliet, adamiet, bandiet, neofiet, failliet, favoriet
+- beet, fade, gate, heet, keet, leed, peet, reet, weet, breed, kleed, kreet, wreed, gereed, spleet, decreet
+- beiden, heiden, leiden, lijden, rijden, wijden, zijden, glijden, snijden, afrijden, belijden, berijden, geleiden, inleiden, inrijden, inwijden
+- bek, dek, gek, hek, kek, lek, rek, sec, drek, plek, spek, stek, trek, vlek, bestek, gebrek
+- bekken, dekken, kweken, lekken, nekken, rekken, wekken, plekken, trekken, vlekken, strekken, betrekken, bevlekken, inchecken, natrekken, omtrekken
+- bel, cel, del, fel, gel, hel, lel, pel, rel, tel, vel, wel, kwel, stel, appel, bedel
+- bellen, pellen, tellen, vellen, stellen, afbellen, schellen, afstellen, beknellen, bestellen, instellen, ontwellen, opstellen, vertellen, aanstellen, herstellen
+- belt, geld, held, veld, smelt, spelt, geweld, ongesteld, opgesteld, wisselgeld, samengesteld, spanningsveld
+- best, nest, pest, test, vest, arrest, gewest, manifest, arendsnest, wespennest, adelaarsnest
+- bier, dier, gier, lier, nier, pier, sier, vier, wier, klier, spier, zwier, papier, schier, vizier, klavier
+- bikken, kicken, kikken, mikken, pikken, tikken, wikken, blikken, klikken, knikken, prikken, stikken, zwikken, aflikken, schikken, strikken
+- bil, kil, pil, ril, til, wil, bril, dril, gril, pril, spil, stil, chill, pupil, schil, peulenschil
+- binden, vinden, grinden, zwinden, afwinden, bevinden, ombinden, omwinden, opwinden, aanbinden, ontbinden, verbinden, verwinden, verblinden, onderbinden
+- binnen, linnen, minnen, pinnen, winnen, zinnen, spinnen, beginnen, beminnen, bezinnen, gewinnen, ontginnen, ontwinnen, ontspinnen, overwinnen, verspinnen
+- bint, fint, kind, lint, pint, tint, wind, blind, plint, hyacint, welgezind, kerstekind, mensenkind, zorgenkind
+- bis, cis, dis, fis, gis, avis, bies, dies, kies, mies, vies, bries, dries, spies, vlies, devies
+- bit, git, hit, kit, lid, pit, rit, wit, zit, klit, shit, bezit, gelid, legit, split, zwart-wit
+- bo, do, go, ko, lo, zo, blo, pro, alzo, flow, hallo, hoezo, bureau, hierzo, mikado, numero
+- board, boord, moord, poort, soort, woord, akkoord, gesmoord, paspoort, ongehoord, buitenboord, letterwoord, volkerenmoord
+- bod, bot, dot, hot, kot, lot, mot, pot, rot, tot, vot, zot, knot, plod, shot, slot
+- boe, hoe, joe, koe, moe, oeh, roe, toe, coup, taboe, maraboe, kiekeboe, passe-partout
+- boeien, moeien, roeien, bloeien, broeien, gloeien, groeien, knoeien, snoeien, stoeien, vloeien, bemoeien, aangroeien, ontgroeien
+- boek, doek, hoek, koek, look, zoek, broek, kloek, snoek, bezoek, fotoboek, blauwboek, dodenboek, pannenkoek, receptenboek
+- boelen, doelen, poolen, voelen, woelen, spoelen, bedoelen, bekoelen, gevoelen, omwoelen, aanvoelen, verkoelen, doorspoelen, onderkoelen, overspoelen
+- boer, hoer, koer, loer, moer, roer, toer, tour, voer, broer, snoer, stoer, vloer, invoer, retour, pandoer
+- boeren, loeren, poeren, roeren, voeren, vloeren, beroeren, invoeren, opvoeren, aanvoeren, uitvoeren, doorvoeren, overvoeren, koekeloeren
+- bok, dok, fok, gok, hok, kok, lok, mok, nok, rok, sok, tok, amok, blok, brok, klok
+- bokken, dokken, fokken, jokken, lokken, mokken, rokken, tokken, klokken, knokken, snokken, opfokken, schokken, betrokken
+- bol, col, dol, hol, kol, lol, mol, nol, rol, sol, tol, vol, drol, knol, krol, poll
+- bomen, komen, romen, stomen, afromen, bekomen, omzomen, opkomen, uitkomen, volkomen, afstromen, overkomen, voorkomen, klaarkomen, terugkomen, doorstromen
+- bon, ton, bron, pion, cocon, rayon, salon, spion, talon, balkon, carbon, dragon, jargon, kanton, karton, makron
+- bond, bont, hond, kont, mond, pond, rond, blond, front, grond, pront, stond, gezond, stront, verbond, halfrond
+- boom, home, loom, toom, zoom, droom, stroom, fantoom, polynoom, symptoom, kerstboom, suikeroom, tulpenboom
+- boos, doos, hoos, loos, poos, roos, soos, voos, broos, kroos, hausse, ademloos, framboos, mateloos, nodeloos, virtuoos
+- bord, fort, gort, kort, port, vort, sport, stort, rapport, support, transport, toetsenbord
+- bouwen, houwen, vouwen, brouwen, grauwen, trouwen, afbouwen, bedauwen, benauwen, ombouwen, opbouwen, schouwen, ontvouwen, volbouwen, beschouwen, vertrouwen
+- bucht, lucht, tucht, zucht, klucht, vlucht, vrucht, gerucht, gevlucht, levenslucht, vogelvlucht, retourvlucht
+- buis, huis, kuis, muis, ruis, abuis, kluis, kruis, pluis, thuis, truis, struis, tehuis, kombuis, modehuis, sterfhuis
+- bul, gul, kul, lul, mul, nul, pul, rul, knul, krul, prul, pull, ampul, gebrul, onbenul, hondenlul
+- cabine, marine, latrine, piscine, routine, terrine, aspirine, gabardine, colchicine, discipline, melkmachine, schaafmachine, oorlogsmachine
+- ceel, deel, geel, heel, keel, rail, reel, veel, weel, reëel, steel, geheel, moreel, paneel, scheel, toneel
+- chic, giek, kiek, piek, teak, wiek, ziek, kliek, kriek, antiek, komiek, muziek, optiek, tuniek, agogiek, grafiek
+- cynisme, purisme, racisme, realisme, activisme, idealisme, idiotisme, nihilisme, organisme, paroxisme, populisme, belgicisme, communisme, fetisjisme, maniërisme, mechanisme
+- dagen, jagen, wagen, zagen, dragen, klagen, slagen, vragen, behagen, belagen, opjagen, aanjagen, afdragen, bedragen, beklagen, gedragen
+- degen, negen, tegen, vegen, wegen, zegen, plegen, belegen, bewegen, verlegen, verwegen, houwdegen, meebewegen, zonneregen, zwavelregen, honderdnegen
+- deken, teken, weken, breken, kweken, steken, wreken, spreken, afbreken, afpreken, besteken, bespreken, deelteken, ontsteken, uitsteken, verbreken
+- delen, helen, melen, spelen, stelen, bedelen, inspelen, kantelen, uitdelen, verdelen, verhelen, vervelen, aanspelen, meespelen, ontstelen, toespelen
+- dertig, eenendertig, zesendertig, achtendertig, drieëndertig, tweeëndertig, vierendertig, vijfendertig, honderddertig, negenendertig, zevenendertig, zeshonderddertig, achthonderddertig, driehonderddertig, tweehonderddertig, vierhonderddertig
+- dicht, licht, nicht, zicht, sticht, allicht, bericht, gericht, gewicht, gezicht, schicht, gesticht, evenwicht, overzicht, regelnicht, vergezicht
+- dichten, lichten, richten, belichten, inrichten, uitlichten, verdichten, verlichten, ontwrichten, voorlichten, onderbelichten
+- dien, tien, zien, green, bezien, gezien, indien, opzien, aanzien, misogyn, miszien, praline, androgyn, stramien, aubergine, masculien
+- dik, fik, lik, mik, pik, tik, blik, flik, klik, kwik, prik, slik, snik, zwik, stick, strik
+- ding, ring, kring, string, regeling, dorpeling, koppeling, lieveling, onderling, wandeling, zoldering, zuivering, benadering, eersteling, fietseling, inboorling
+- dip, kip, lip, tip, wip, chip, clip, grip, klip, knip, krib, slip, snip, trip, schip, strip
+- dis, gis, lis, mis, ris, vis, wis, fris, miss, gewis, erfenis, zilvervis, bekentenis, gelijkenis, getuigenis, gedachtenis
+- dood, goot, jood, koot, lood, loot, moot, nood, noot, poot, rood, toot, bloot, brood, groot, kloot
+- doop, hoop, loop, knoop, sloop, beloop, siroop, stroop, verloop, bioscoop, doorloop, eurofoob, goedkoop, overhoop, overloop, puinhoop
+- doppen, hoppen, koppen, poppen, soppen, toppen, droppen, kloppen, kroppen, stoppen, schoppen, stroppen, ontpoppen, verstoppen
+- duiken, luiken, ruiken, sluiken, smuiken, beluiken, induiken, gebruiken, ontduiken, misbruiken, uilskuiken, onderduiken
+- echt, recht, knecht, onecht, slecht, gehecht, gerecht, terecht, zogezegd, onterecht, havenrecht, regelrecht, auteursrecht, meesterknecht, moddergevecht, achterhoedegevecht
+- eer, beer, geer, heer, leer, meer, neer, peer, teer, veer, weer, zeer, queer, sfeer, skeer, smeer
+- ei, bei, bij, gei, gij, kei, lei, mij, rei, rij, wei, zij, blei, blij, brij, vrij
+- eigen, tijgen, dreigen, krijgen, aanhijgen, aantijgen, bedreigen, bestijgen, opstijgen, bloedeigen, ontstijgen, stilzwijgen
+- eik, dijk, lijk, rijk, tijk, wijk, zeik, blijk, sjeik, bereik, gelijk, inkijk, ongelijk, praktijk, tegelijk, achterlijk
+- eis, ijs, beis, hijs, rijs, sijs, wijs, anijs, grijs, prijs, spijs, trijs, bewijs, radijs, matrijs, patrijs
+- elf, zelf, uzelf, gewelf, vanzelf, zijzelf, zichzelf, honderdelf, zeshonderdelf, achthonderdelf, driehonderdelf, tweehonderdelf, vierhonderdelf, vijfhonderdelf, negenhonderdelf, zevenhonderdelf
+- end, band, bent, cent, gent, tent, vent, agent, krent, plant, prent, stand, absent, accent, attent, bekend
+- er, air, her, per, ver, fair, ster, flair, omver, binair, polair, square, atomair, bergère, couvert, elitair
+- eren, beren, geren, keren, leren, teren, veren, weren, smeren, zweren, acteren, bekeren, beteren, bezeren, cederen, citeren
+- es, bes, ces, des, ges, hes, mes, nes, zes, bles, adres, bordes, cipres, expres, proces, redres
+- even, geven, leven, zeven, kleven, sneven, steven, zweven, afgeven, begeven, beleven, beneven, gegeven, naleven, opgeven, streven
+- fijn, gijn, lijn, mijn, pijn, rein, sein, zijn, brein, klein, trein, zwijn, balein, domein, komijn, kozijn
+- fucken, rukken, drukken, plukken, bedrukken, opdrukken, verrukken, uitdrukken, kaalplukken, onderdrukken, verongelukken
+- geit, meid, mijt, tijd, weit, wijd, knijt, krijt, beleid, geheid, schijt, strijd, edelheid, pariteit, kwaliteit, majesteit
+- gieten, begieten, genieten, schieten, vergieten, volgieten, beschieten, overgieten, vervlieten, aanschieten, ontschieten, verschieten, volschieten, doorschieten, zwartepieten
+- goal, kool, pool, zool, idool, viool, creool, parool, school, aureool, console, mongool, symbool, capriool, gladiool, parabool
+- goed, hoed, koet, moed, poet, toet, voet, zoet, bloed, knoet, kroet, shoot, snoet, spoed, stoet, vloed
+- ha, ja, ka, la, na, sla, spa, tja, alla, hoera, sepia, choepa, cinema, mitswa, tunica, weerga
+- haken, laken, maken, raken, taken, waken, braken, diaken, kraken, smaken, staken, bewaken, geraken, inmaken, opmaken, schaken
+- hap, kap, lab, lap, map, nap, pap, rap, tap, flap, klap, knap, krap, kwab, sjap, slap
+- happen, kappen, lappen, pappen, tappen, klappen, snappen, stappen, tjappen, trappen, afkappen, aanlappen, afstappen, opknappen, schrappen, verkappen
+- heden, reden, kleden, treden, beneden, bekleden, betreden, omkleden, ontleden, tevreden, verleden, aansmeden, ontkleden, verkleden, aanbesteden
+- helling, stelling, aftelling, instelling, bijstelling, herstelling, versnelling, voorstelling, vrijstelling, samenstelling, belangstelling, eiwitsamenstelling
+- hiel, kiel, piel, ziel, acryl, asiel, kriel, civiel, debiel, mobiel, fossiel, profiel, stabiel, subtiel, textiel, eurofiel
+- honderdzeventig, zeshonderdzeventig, achthonderdzeventig, driehonderdzeventig, tweehonderdzeventig, vierhonderdzeventig, vijfhonderdzeventig, honderdeenenzeventig, honderdzesenzeventig, negenhonderdzeventig, zevenhonderdzeventig, honderdachtenzeventig, honderddrieënzeventig, honderdtweeënzeventig, honderdvierenzeventig, honderdvijfenzeventig
+- horen, toren, voren, scoren, smoren, sporen, storen, behoren, geboren, aanhoren, verloren, doorboren, overhoren, vuurtoren, aangeboren
+- hut, kut, mud, nut, put, rut, tut, flut, grut, prut, stud, trut, schut
+- hé, hee, mee, oké, pee, ree, wee, zee, café, idee, kwee, slee, snee, thee, tree, twee
+- ie, ki, li, pi, die, mie, tee, wie, abri, drie, knie, spie, genie, jelie, magie, regie
+- ijken, kijken, lijken, wijken, zeiken, blijken, bereiken, nakijken, omkijken, opkijken, strijken, bezwijken, uitkijken, verkijken, bestrijken, doorkijken
+- ijl, feil, geil, gijl, heil, keil, mijl, pijl, veil, wijl, zeil, steil, stijl, terwijl
+- in, min, pin, vin, zin, skin, spin, bazin, beulin, boerin, gekkin, heidin, mannin, slavin, cheffin, engelin
+- jade, made, wade, kwade, spade, decade, façade, genade, parade, salade, triade, brigade, plejade, accolade, blokkade, limonade
+- juk, ruk, tuk, druk, fuck, kruk, stuk, geluk, ongeluk, overdruk, hamerstuk, onderdruk, puzzelstuk
+- kerk, merk, werk, sterk, vlerk, zwerk, aardewerk, achterwerk, buitenwerk, kledingmerk, monnikenwerk, schilderwerk
+- keur, kleur, steur, gezeur, majeur, mineur, pikeur, vapeur, amateur, coureur, douceur, facteur, terreur, jongleur, directeur, formateur
+- kist, twist, bassist, beslist, florist, realist, amethist, bloemist, kolonist, loyalist, hellenist, machinist, onbeslist, antichrist, evangelist, kapitalist
+- kou, nou, tau, bouw, gauw, gouw, jouw, lauw, nauw, rauw, rouw, touw, wouw, blauw, flauw, grauw
+- laten, blaten, nalaten, loslaten, ontlaten, toelaten, uitlaten, verlaten, verwaten, aanpraten, aderlaten, overlaten, uitpraten
+- leek, week, bleek, break, kreek, kweek, preek, speek, steek, streek, oversteek, cartotheek, discotheek
+- leggen, zeggen, beleggen, inleggen, omleggen, uitleggen, verzeggen, overleggen, vastleggen, voorzeggen, droogleggen
+- lering, tering, legering, regering, sanering, bezwering, fundering, garnering, lancering, uitkering, verkering, vertering, schakering, adressering, borstwering, formulering
+- letten, wetten, zetten, smetten, afzetten, bezetten, invetten, opzetten, ontzetten, uitzetten, verzetten, doorzetten, overzetten, vastzetten, voorzetten
+- lezen, pezen, wezen, vlezen, belezen, genezen, verlezen, verwezen, zeewezen, doorlezen, leedwezen, overlezen
+- lief, ojief, actief, gerief, motief, tarief, massief, passief, additief, apocrief, ergatief, eruptief, negatief, poeslief, positief, relatief
+- lijf, rijf, vijf, wijf, olijf, stijf, schijf, bedrijf, verblijf, stokstijf, honderdvijf, zeshonderdvijf, achthonderdvijf, driehonderdvijf, tweehonderdvijf, vierhonderdvijf
+- machtig, tachtig, onmachtig, aandachtig, waarachtig, allemachtig, eenentachtig, zesentachtig, achtentachtig, drieëntachtig, tweeëntachtig, vierentachtig, vijfentachtig, honderdtachtig, negenentachtig, zevenentachtig
+- merken, werken, beperken, bewerken, inwerken, aanmerken, aanwerken, oormerken, verwerken, doorwerken, overwerken, versterken, tegenwerken
+- munt, punt, rund, orgelpunt, pepermunt, cryptomunt, dubbelpunt, hoogtepunt, kantelpunt, zwaartepunt, aanknopingspunt
+- natie, gratie, citatie, creatie, optatie, vacatie, animatie, collatie, deflatie, formatie, inflatie, isolatie, migratie, operatie, variatie, alteratie
+- negentig, eenennegentig, zesennegentig, achtennegentig, drieënnegentig, tweeënnegentig, vierennegentig, vijfennegentig, honderdnegentig, negenennegentig, zevenennegentig, zeshonderdnegentig, achthonderdnegentig, driehonderdnegentig, tweehonderdnegentig, vierhonderdnegentig
+- oen, doen, dóén, hoen, noen, toen, zoen, groen, kapoen, limoen, meloen, berkoen, biljoen, cartoon, harpoen, kardoen
+- of, bof, dof, hof, kof, lof, mof, pof, sof, tof, grof, prof, slof, stof, verlof, badstof
+- om, bom, dom, gom, kom, lom, mom, som, blom, krom, stom, kolom, gebrom, rondom, achterom, eigendom
+- oog, boog, hoog, toog, droog, betoog, omhoog, analoog, epiloog, triloog, negenoog, trialoog, hemelhoog, paardenoog
+- oor, boor, door, foor, hoor, koor, moor, voor, vóór, corps, ivoor, sloor, smoor, spoor, gehoor, record
+- op, bob, dop, hop, kop, lob, mop, pop, sop, top, vop, drop, glop, klop, knop, krop
+- open, dopen, lopen, nopen, slopen, belopen, bezopen, inkopen, inlopen, nalopen, omdopen, stropen, aanlopen, bijlopen, herdopen, loslopen
+- oud, bout, fout, goud, hout, koud, zout, scout, smout, stout, behoud, benauwd, ijskoud, doodkoud, black-out, havermout
+- page, etage, stage, bagage, garage, dijkage, etalage, montage, moulage, passage, cabotage, equipage, plantage, pluimage, stellage, arbitrage
+- politie, positie, abolitie, conditie, partitie, appositie, depositie, exercitie, expeditie, oppositie, competitie, compositie, decompositie
+- rijven, blijven, drijven, afdrijven, bedrijven, beklijven, schrijven, aandrijven, bijblijven, uitdrijven, beschrijven, overblijven, overdrijven, aanschrijven, overschrijven
+- twintig, eenentwintig, zesentwintig, achtentwintig, drieëntwintig, tweeëntwintig, vierentwintig, vijfentwintig, honderdtwintig, negenentwintig, zevenentwintig, zeshonderdtwintig, achthonderdtwintig, driehonderdtwintig, tweehonderdtwintig, vierhonderdtwintig
+- uil, buil, guil, kuil, muil, ruil, tuil, vuil, zuil, druil, schuil, valkuil, etterbuil, reclamezuil, slangenkuil
+- uit, buit, duit, huid, kuit, luid, luit, ruit, tuit, fluit, kluit, kruid, snuit, spuit, geruit, schuit
+- uiten, buiten, muiten, ruiten, tuiten, fluiten, sluiten, snuiten, spuiten, stuiten, spruiten, opsluiten, vanbuiten, overspuiten, aaneensluiten
+- uur, duur, huur, kuur, muur, vuur, zuur, azuur, stuur, cesuur, figuur, natuur, onguur, bestuur, cultuur, frituur
+- veertig, eenenveertig, zesenveertig, achtenveertig, drieënveertig, tweeënveertig, vierenveertig, vijfenveertig, honderdveertig, negenenveertig, zevenenveertig, zeshonderdveertig, achthonderdveertig, driehonderdveertig, tweehonderdveertig, vierhonderdveertig
+- vijftig, eenenvijftig, zesenvijftig, achtenvijftig, drieënvijftig, tweeënvijftig, vierenvijftig, vijfenvijftig, honderdvijftig, negenenvijftig, zevenenvijftig, zeshonderdvijftig, achthonderdvijftig, driehonderdvijftig, tweehonderdvijftig, vierhonderdvijftig
+- zestig, eenenzestig, zesenzestig, achtenzestig, drieënzestig, tweeënzestig, vierenzestig, vijfenzestig, honderdzestig, negenenzestig, zevenenzestig, zeshonderdzestig, achthonderdzestig, driehonderdzestig, tweehonderdzestig, vierhonderdzestig
+- zevenhonderdnegentig, honderdzevenennegentig, zeshonderdzevenennegentig, zevenhonderdeenennegentig, zevenhonderdzesennegentig, achthonderdzevenennegentig, driehonderdzevenennegentig, tweehonderdzevenennegentig, vierhonderdzevenennegentig, vijfhonderdzevenennegentig, zevenhonderdachtennegentig, zevenhonderddrieënnegentig, zevenhonderdtweeënnegentig, zevenhonderdvierennegentig, zevenhonderdvijfennegentig, negenhonderdzevenennegentig
+- zingen, dringen, dwingen, swingen, wringen, beringen, springen, afdwingen, verdingen, aandringen, afspringen, ontwringen, doordringen, ontspringen, verspringen
+- één, been, geen, heen, leen, teen, veen, green, kween, speen, steen, aaneen, alleen, gemeen, meteen, algemeen

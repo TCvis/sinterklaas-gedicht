@@ -1,0 +1,10 @@
+# Testresultaten van de skill-creator (lokaal)
+sinterklaas-gedicht-workspace/
+
+# Lokale instellingen
+.claude/settings.local.json
+.DS_Store
+*.zip
+*.skill
+__pycache__/
+*.pyc
